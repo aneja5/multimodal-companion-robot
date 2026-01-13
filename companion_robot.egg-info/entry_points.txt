@@ -1,0 +1,6 @@
+[console_scripts]
+camera_test = companion_robot.camera_test_node:main
+gesture_detection = companion_robot.gesture_detection_node:main
+owner_recognition = companion_robot.owner_recognition_node:main
+person_detection = companion_robot.person_detection_node:main
+visualization = companion_robot.visualization_node:main

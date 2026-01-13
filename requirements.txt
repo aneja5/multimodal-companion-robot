@@ -1,0 +1,21 @@
+# PyTorch with CUDA 12.1 support (for RTX 4060)
+torch>=2.0.0
+torchvision>=0.15.0
+
+# Core dependencies (compatible with Python 3.12)
+numpy>=1.26.0,<2.0
+opencv-contrib-python==4.8.1.78
+
+# Computer Vision & ML
+ultralytics>=8.0.0
+protobuf==4.25.3
+mediapipe>=0.10.14
+
+# Utilities
+pillow>=9.0.0
+
+# ROS 2 (will use system packages, but listed for reference)
+# rclpy - use system package
+# sensor_msgs - use system package
+# geometry_msgs - use system package
+# cv_bridge - use system package
